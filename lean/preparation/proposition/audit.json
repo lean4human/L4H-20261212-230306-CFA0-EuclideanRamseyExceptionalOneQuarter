@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Dimension one remains in scope. The finite screening misses this ratio without supplying a proof that all colorings fail.",
+      "clause": "source-claim",
+      "conclusion": "The proposition asks exactly whether a suitable two-coloring exists in every positive dimension at this ratio.",
+      "definitions": "The red triple has unit spacing. The blue progression has twenty-one terms and common step norm one half.",
+      "dependencies": "EuclideanSpace, its norm, real scalars, Boolean colors and a finite list of term indices express the complete question.",
+      "hypotheses": "Dimension positivity and both step norms are explicit. The fixed positive blue spacing squares to the ratio named in the question.",
+      "nonvacuity": "A unit coordinate vector and half of that vector give actual progression directions in dimension one.",
+      "quantifiers": "Every positive natural dimension must admit a coloring. Each coloring must exclude both types of progression for every base and direction.",
+      "scope_and_credit": "This question is the one-quarter case in Leung and Yip. The source date and open reference are preserved.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "80804ace06a75b60e26d75654e81e79b1c17dadb2fc1461012ed044e7983849e",
+  "repository": "lean4human/L4H-20261212-230306-CFA0-EuclideanRamseyExceptionalOneQuarter",
+  "reviewer_operation": "site-review-H-jymoIy0UAyIQM7SQn2WCFQD34ShhjQnnNr3qRb8zs",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Page 8 identifies one quarter as a squared ratio left open in the twenty-one-term conclusion. The frozen target uses its positive square root, one half, and all positive dimensions.",
+  "source_digest": "1c73be6f0027e5729f7055da8dcc322265246e5c8f030f23baddfc48bd58f1f1",
+  "target_id": "proposition"
+}
